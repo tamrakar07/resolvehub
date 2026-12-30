@@ -10,6 +10,13 @@ Built as a portfolio project by **Anjali Tamrakar**
 [LinkedIn](https://www.linkedin.com/in/anjali-tamrakar/)) to demonstrate
 production-style full-stack development with Python and React.
 
+## Live Demo
+
+**[resolvehub-five.vercel.app](https://resolvehub-five.vercel.app)** — demo logins are shown on the sign-in page (password `demo1234`).
+Backend API: [resolvehub-api-2sme.onrender.com/docs](https://resolvehub-api-2sme.onrender.com/docs)
+
+> Free-tier hosting: the backend may take ~50 seconds to wake on the first request.
+
 ## Features
 
 - **Authentication** — register/login with JWT tokens and bcrypt-hashed passwords
